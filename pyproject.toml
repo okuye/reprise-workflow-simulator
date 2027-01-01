@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reprise-workflow-simulator"
+version = "0.0.0"
+description = "A workflow failure simulator for synthetic examples"
+requires-python = ">=3.12,<3.13"
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["reprise*"]
